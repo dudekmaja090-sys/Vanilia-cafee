@@ -1,0 +1,441 @@
+/* ===== RESET I PODSTAWY ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fdf6ee;
+    color: #3d2b1f;
+    line-height: 1.6;
+}
+
+/* ===== KOLORY I ZMIENNE ===== */
+:root {
+    --bezowy: #f5e6d3;
+    --bezowy-ciemny: #e8d0b0;
+    --braz: #8b5e3c;
+    --braz-ciemny: #5c3a1e;
+    --zloty: #c9a96e;
+    --bialy: #fff8f2;
+    --tekst: #3d2b1f;
+    --szary-tekst: #7a5c44;
+    --zaokraglenie: 16px;
+}
+
+/* ===== HEADER ===== */
+header {
+    background-color: var(--braz-ciemny);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.header-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--bezowy);
+    letter-spacing: 1px;
+}
+
+nav {
+    display: flex;
+    gap: 8px;
+}
+
+nav a {
+    color: var(--bezowy);
+    text-decoration: none;
+    padding: 8px 18px;
+    border-radius: 50px;
+    font-weight: 500;
+    transition: background 0.3s, color 0.3s;
+}
+
+nav a:hover {
+    background-color: var(--zloty);
+    color: var(--braz-ciemny);
+}
+
+/* ===== HERO ===== */
+.hero {
+    background: linear-gradient(135deg, var(--braz-ciemny) 0%, var(--braz) 100%);
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 24px;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    color: var(--bezowy);
+    margin-bottom: 16px;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    color: var(--bezowy-ciemny);
+    max-width: 600px;
+    margin: 0 auto 32px;
+}
+
+/* ===== PRZYCISK ===== */
+.btn {
+    background-color: var(--zloty);
+    color: var(--braz-ciemny);
+    padding: 14px 36px;
+    border: none;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.btn:hover {
+    background-color: var(--bezowy);
+    transform: translateY(-2px);
+}
+
+/* ===== SEKCJE ===== */
+.section {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 70px 24px;
+}
+
+.section h2 {
+    text-align: center;
+    font-size: 2.2rem;
+    color: var(--braz-ciemny);
+    margin-bottom: 12px;
+}
+
+.section-opis {
+    text-align: center;
+    color: var(--szary-tekst);
+    font-size: 1.05rem;
+    margin-bottom: 48px;
+}
+
+/* ===== MENU ===== */
+.menu-grid {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.menu-karta {
+    background-color: var(--bialy);
+    border-radius: var(--zaokraglenie);
+    padding: 32px 28px;
+    flex: 1 1 220px;
+    max-width: 260px;
+    box-shadow: 0 4px 16px rgba(139, 94, 60, 0.12);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.menu-karta:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 24px rgba(139, 94, 60, 0.2);
+}
+
+.menu-ikona {
+    font-size: 2.5rem;
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+.menu-karta h3 {
+    text-align: center;
+    font-size: 1.3rem;
+    color: var(--braz-ciemny);
+    margin-bottom: 16px;
+    border-bottom: 2px solid var(--bezowy-ciemny);
+    padding-bottom: 10px;
+}
+
+.menu-karta ul {
+    list-style: none;
+}
+
+.menu-karta ul li {
+    padding: 6px 0;
+    color: var(--szary-tekst);
+    border-bottom: 1px solid var(--bezowy);
+    font-size: 0.95rem;
+}
+
+.menu-karta ul li:last-child {
+    border-bottom: none;
+}
+
+/* ===== GALERIA ===== */
+.galeria-section {
+    background-color: var(--bezowy);
+    max-width: 100%;
+    padding: 70px 24px;
+}
+
+.galeria-section h2,
+.galeria-section .section-opis {
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.galeria-grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.galeria-karta {
+    flex: 1 1 280px;
+    max-width: 340px;
+    height: 220px;
+    background-color: var(--bezowy-ciemny);
+    border-radius: var(--zaokraglenie);
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(92, 58, 30, 0.15);
+    transition: transform 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.galeria-karta:hover {
+    transform: scale(1.04);
+}
+
+.galeria-placeholder {
+    text-align: center;
+    font-size: 2.5rem;
+    color: var(--braz-ciemny);
+    line-height: 1.8;
+    font-weight: 600;
+}
+
+/* ===== LOKALIZACJA ===== */
+.lokalizacja-box {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+
+.lokalizacja-info {
+    flex: 1 1 260px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.info-karta {
+    background-color: var(--bialy);
+    border-radius: var(--zaokraglenie);
+    padding: 20px 24px;
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    box-shadow: 0 2px 10px rgba(139, 94, 60, 0.1);
+}
+
+.info-ikona {
+    font-size: 1.8rem;
+    margin-top: 2px;
+}
+
+.info-karta strong {
+    display: block;
+    color: var(--braz-ciemny);
+    font-size: 1rem;
+    margin-bottom: 4px;
+}
+
+.info-karta p {
+    color: var(--szary-tekst);
+    font-size: 0.95rem;
+}
+
+.mapa-wrapper {
+    flex: 2 1 400px;
+    min-height: 350px;
+    border-radius: var(--zaokraglenie);
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(92, 58, 30, 0.2);
+}
+
+.mapa-wrapper iframe {
+    display: block;
+    width: 100%;
+    height: 350px;
+}
+
+/* ===== REZERWACJA ===== */
+.rezerwacja-section {
+    background-color: var(--bezowy);
+    max-width: 100%;
+    padding: 70px 24px;
+}
+
+.rezerwacja-section h2,
+.rezerwacja-section .section-opis {
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.formularz-box {
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: var(--bialy);
+    border-radius: var(--zaokraglenie);
+    padding: 40px 36px;
+    box-shadow: 0 6px 24px rgba(92, 58, 30, 0.15);
+}
+
+.formularz-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.formularz-group label {
+    font-weight: 600;
+    color: var(--braz-ciemny);
+    margin-bottom: 6px;
+    font-size: 0.95rem;
+}
+
+.formularz-group input,
+.formularz-group select,
+.formularz-group textarea {
+    padding: 12px 16px;
+    border: 2px solid var(--bezowy-ciemny);
+    border-radius: 12px;
+    font-size: 1rem;
+    color: var(--tekst);
+    background-color: var(--bezowy);
+    outline: none;
+    transition: border-color 0.3s;
+    font-family: inherit;
+}
+
+.formularz-group input:focus,
+.formularz-group select:focus,
+.formularz-group textarea:focus {
+    border-color: var(--braz);
+}
+
+.formularz-row {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.formularz-row .formularz-group {
+    flex: 1 1 150px;
+}
+
+.formularz-box .btn {
+    width: 100%;
+    margin-top: 8px;
+    font-size: 1.05rem;
+}
+
+/* ===== STOPKA ===== */
+footer {
+    background-color: var(--braz-ciemny);
+    color: var(--bezowy);
+    padding: 48px 24px;
+}
+
+.footer-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.footer-logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--zloty);
+}
+
+.footer-info p {
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+    color: var(--bezowy-ciemny);
+}
+
+.footer-copy {
+    width: 100%;
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--szary-tekst);
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 20px;
+    margin-top: 8px;
+}
+
+/* ===== RESPONSYWNOŚĆ ===== */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    nav {
+        gap: 4px;
+    }
+
+    nav a {
+        padding: 6px 12px;
+        font-size: 0.9rem;
+    }
+
+    .lokalizacja-box {
+        flex-direction: column;
+    }
+
+    .mapa-wrapper {
+        width: 100%;
+    }
+
+    .menu-karta {
+        max-width: 100%;
+    }
+
+    .formularz-box {
+        padding: 24px 20px;
+    }
+
+    .formularz-row {
+        flex-direction: column;
+    }
+}
